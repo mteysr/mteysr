@@ -5,6 +5,20 @@
   <a href="https://www.linkedin.com/in/meteyasar">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://github.com/mteysr?tab=repositories">All repositories ↗</a>
 </p>
 
+<h2 align="center">Programming languages</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,dart,js,c,bash,solidity" width="330" alt="Python, Dart, JavaScript, C, Bash and Solidity"><br>
+  <sub>Python &nbsp;·&nbsp; Dart &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; C &nbsp;·&nbsp; Bash &nbsp;·&nbsp; Solidity</sub>
+</p>
+
+<h3 align="center">Frameworks &amp; tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,flask,flutter,docker,nginx,git" width="330" alt="Django, Flask, Flutter, Docker, Nginx and Git"><br>
+  <sub>Django &nbsp;·&nbsp; Flask &nbsp;·&nbsp; Flutter &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Nginx &nbsp;·&nbsp; Git</sub>
+</p>
+
 ## Selected work
 
 <table>
@@ -13,13 +27,13 @@
 <p><a href="https://github.com/mteysr/Hata_defteri"><img width="100%" src="./hata-defteri.svg" alt="Hata Defteri — Offline study notebook"></a></p>
 <p>Photograph a question you got wrong, tag the mistake and try it again after 1, 3, 7, 15 and 30 days.</p>
 <p>Photos, notes and progress stay on your device, so you can study offline.</p>
-<code>Flutter</code> <code>Riverpod</code>
+<code>Dart</code> <code>Flutter</code> <code>Riverpod</code>
 </td>
 <td width="50%" valign="top">
 <p><a href="https://github.com/mteysr/Stellar"><img width="100%" src="./stellar.svg" alt="Stellar — Wallet dashboard"></a></p>
 <p>Sign in with your Freighter wallet to check balances, send payments and browse your transaction history.</p>
 <p>A JavaScript frontend talks to a Django REST API. Docker Compose runs both locally.</p>
-<code>Django</code> <code>Docker</code>
+<code>Python</code> <code>JavaScript</code> <code>Django</code>
 </td>
 </tr>
 </table>
