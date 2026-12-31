@@ -1,48 +1,27 @@
-<h1 align="center">Mete Yaşar</h1>
+<img src="./istanbul.svg" width="100%" alt="Mete Yaşar — Backend &amp; Mobile Developer in Istanbul, Türkiye">
 
 <p align="center">
-  <strong>Backend &amp; Mobile Developer</strong> &nbsp;·&nbsp; Istanbul, Türkiye
+  I build APIs with <strong>Django</strong> and <strong>Flask</strong>, and mobile apps with <strong>Flutter</strong>.<br>
+  <a href="https://www.linkedin.com/in/meteyasar">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://github.com/mteysr?tab=repositories">All repositories ↗</a>
 </p>
 
-<p align="center">
-  I build APIs with Django and Flask, and mobile apps with Flutter.
-</p>
+## Selected work
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/meteyasar">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/mteysr?tab=repositories">All repositories</a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/mteysr/Hata_defteri"><img width="100%" src="./hata-defteri.svg" alt="Hata Defteri — Offline study notebook"></a></p>
+<p>Photograph missed questions and review them offline at spaced intervals.</p>
+<code>Flutter</code> <code>Riverpod</code>
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/mteysr/Stellar"><img width="100%" src="./stellar.svg" alt="Stellar — Wallet dashboard"></a></p>
+<p>Connect Freighter to send payments and track your balance on Stellar.</p>
+<code>Django</code> <code>Docker</code>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,flask,dart,flutter,js,c,docker&amp;theme=dark" width="368" alt="Python, Django, Flask, Dart, Flutter, JavaScript, C and Docker">
-</p>
+### Systems programming in C
 
-## Featured projects
-
-### [Hata Defteri](https://github.com/mteysr/Hata_defteri) · Offline study app
-
-Photograph a question you got wrong and tag what tripped you up. Hata Defteri brings it back after **1, 3, 7, 15 and 30 days** so you can see what stuck.
-
-The app includes 900+ practice questions, flashcards with text-to-speech and progress charts. Photos, notes and study history stay on your device.
-
-`Flutter` `Dart` `Riverpod` `Hive`
-
-### [Stellar](https://github.com/mteysr/Stellar) · Wallet dashboard
-
-Sign in with a Freighter wallet to check balances, send payments and browse transaction history on the Stellar network.
-
-A plain JavaScript frontend talks to a Django REST API. One Docker Compose command starts the app, and the repository includes a sample Soroban smart contract.
-
-`Python` `Django REST Framework` `JavaScript` `Docker` `Soroban`
-
-## Systems programming in C
-
-Four projects from the 42 curriculum, each built around a different constraint.
-
-| Project | Challenge |
-| :--- | :--- |
-| [Push_swap](https://github.com/mteysr/Push_swap) | Sort numbers in as few moves as possible using two stacks. |
-| [Minitalk](https://github.com/mteysr/Minitalk) | Send text between processes using only Unix signals. |
-| [So_long](https://github.com/mteysr/So_long) | Build a 2D game and check that every map has a valid path. |
-| [Libft](https://github.com/mteysr/Libft) | Reimplement core C functions for strings, memory and lists. |
+At 42 School, I built a [C library](https://github.com/mteysr/Libft), sent messages with [Unix signals](https://github.com/mteysr/Minitalk), sorted numbers with [two stacks](https://github.com/mteysr/Push_swap) and made a [2D game](https://github.com/mteysr/So_long).
