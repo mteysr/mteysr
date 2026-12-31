@@ -11,17 +11,33 @@
 <tr>
 <td width="50%" valign="top">
 <p><a href="https://github.com/mteysr/Hata_defteri"><img width="100%" src="./hata-defteri.svg" alt="Hata Defteri — Offline study notebook"></a></p>
-<p>Photograph missed questions and review them offline at spaced intervals.</p>
+<p>Photograph a question you got wrong, tag the mistake and try it again after 1, 3, 7, 15 and 30 days.</p>
+<p>Photos, notes and progress stay on your device, so you can study offline.</p>
 <code>Flutter</code> <code>Riverpod</code>
 </td>
 <td width="50%" valign="top">
 <p><a href="https://github.com/mteysr/Stellar"><img width="100%" src="./stellar.svg" alt="Stellar — Wallet dashboard"></a></p>
-<p>Connect Freighter to send payments and track your balance on Stellar.</p>
+<p>Sign in with your Freighter wallet to check balances, send payments and browse your transaction history.</p>
+<p>A JavaScript frontend talks to a Django REST API. Docker Compose runs both locally.</p>
 <code>Django</code> <code>Docker</code>
 </td>
 </tr>
 </table>
 
-### Systems programming in C
+## How I build
 
-At 42 School, I built a [C library](https://github.com/mteysr/Libft), sent messages with [Unix signals](https://github.com/mteysr/Minitalk), sorted numbers with [two stacks](https://github.com/mteysr/Push_swap) and made a [2D game](https://github.com/mteysr/So_long).
+- **Mobile** · In Hata Defteri, I use Riverpod to manage app state and Hive to store study data locally. I organize the code by feature, from capturing a mistake to reviewing it.
+- **Backend** · In Stellar, I use Django REST Framework for the API and Freighter for wallet authentication. The repository also includes a sample Soroban smart contract.
+
+## Systems programming in C
+
+At 42 School, I started with string and memory functions and worked my way up to coordinating threads. Here are six projects from that path.
+
+| Project | What I built |
+| :--- | :--- |
+| [Libft](https://github.com/mteysr/Libft) | A library of C functions for strings, memory and linked lists. |
+| [Get_next_line](https://github.com/mteysr/Get_next_line) | A line reader that saves leftover bytes for the next call. |
+| [Push_swap](https://github.com/mteysr/Push_swap) | A sorting algorithm that uses two stacks and a limited set of moves. |
+| [Minitalk](https://github.com/mteysr/Minitalk) | A client and server that exchange text using Unix signals. |
+| [So_long](https://github.com/mteysr/So_long) | A 2D game with map validation and keyboard controls. |
+| [Philosophers](https://github.com/mteysr/philosophers) | A dining philosophers simulation where threads share forks using mutexes. |
