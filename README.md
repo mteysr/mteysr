@@ -1,4 +1,8 @@
-<img src="./istanbul.svg" width="100%" alt="Mete Yaşar — Backend &amp; Mobile Developer in Istanbul, Türkiye">
+<h1 align="center">Mete Yaşar</h1>
+
+<p align="center">
+  <strong>Backend &amp; Mobile Developer</strong> · Istanbul, Türkiye
+</p>
 
 <p align="center">
   I build APIs with <strong>Django</strong> and <strong>Flask</strong>, and mobile apps with <strong>Flutter</strong>.<br>
